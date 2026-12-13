@@ -5,7 +5,7 @@
 │  12.9716° N, 77.5946° E                  │
 │  STATUS: BUILDING TOOLS FOR NEWS         │
 │          ACCOUNTABILITY                  │
-│  LAST FILED: OCTOBER 2026                │
+│  LAST FILED: DECEMBER 2026               │
 └──────────────────────────────────────────┘
 ```
 
@@ -30,13 +30,13 @@ Citation tracker and news integrity tool.\
 Real journalism gets buried under corporate noise. Knowing what we're reading is what we lack.\
 → [github.com/nishanth-end/integral-signal](https://github.com/nishanth-end/integral-signal)
 
-**Integral Geo** · `V1 LIVE · DEVELOPING`\
+**Integral Geo** · `V1 LIVE · DEVELOPING · OPEN FOR CONTRIBUTIONS`\
 NHAI project tracker, an infrastructure integrity tool.\
 Roads are the backbone of the country's industries. People should be able to see how they're built.\
 → [github.com/nishanth-end/integral-geo](https://github.com/nishanth-end/integral-geo)
 
-**N²M** · `DEVELOPING`\
-Flood prediction ML project with an automated alert system.\
+**N²M** · `Released`\
+Flood prediction ML Research project with an automated alert system.\
 → [github.com/nishanth-end/n2m-rain-model](https://github.com/nishanth-end/n2m-rain-model)
 
 ---
@@ -57,8 +57,8 @@ Flood prediction ML project with an automated alert system.\
 
 ### 04 · FIELD NOTES
 
-- **Running:** 10K at 7:58 pace
-- **Listening:** The 1975, *Yearning Era*
+- **Running:** 10K at 6:32 pace
+- **Listening:** Swedish House Mafia
 - **Bench:** Linux Mint, still alive on a 10-year-old HP Pavilion
 
 ---
