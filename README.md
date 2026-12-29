@@ -30,7 +30,7 @@ Citation tracker and news integrity tool.\
 Real journalism gets buried under corporate noise. Knowing what we're reading is what we lack.\
 → [github.com/nishanth-end/integral-signal](https://github.com/nishanth-end/integral-signal)
 
-**Integral Geo** · `V1 LIVE · DEVELOPING · OPEN FOR CONTRIBUTIONS`\
+**Integral Geo** · `V 0.1 LIVE · DEVELOPING · OPEN FOR CONTRIBUTIONS`\
 NHAI project tracker, an infrastructure integrity tool.\
 Roads are the backbone of the country's industries. People should be able to see how they're built.\
 → [github.com/nishanth-end/integral-geo](https://github.com/nishanth-end/integral-geo)
